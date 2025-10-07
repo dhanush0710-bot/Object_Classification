@@ -1,5 +1,5 @@
 ---
-title: YOLOv8n Real-Time Object Classification
+title: Real-Time Object Classification
 emoji: 📊
 colorFrom: pink
 colorTo: purple
@@ -12,3 +12,4 @@ short_description: App will detect and label objects in real-time
 ---
 
 Check out the configuration reference at https://huggingface.co/docs/hub/spaces-config-reference
+
